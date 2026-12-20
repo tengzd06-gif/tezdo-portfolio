@@ -495,6 +495,7 @@ footer .btn.copied{background:var(--green);color:#fff;border-color:var(--green)}
   .cue-arrow{animation:none}
   .sheet{position:relative}
 }
+@media (prefers-reduced-motion:no-preference){h1 .line{--drift:.14em;animation:headlineDrift 4.8s ease-in-out 1.4s infinite}h1 .line:nth-child(2){--drift:-.12em;animation-delay:1.6s}h1 .line:nth-child(3){--drift:.18em;animation-delay:1.8s}@keyframes headlineDrift{0%,100%{transform:translateX(0)}50%{transform:translateX(var(--drift))}}}
 </style>
 <meta property="og:image" content="https://tengzd06-gif.github.io/tezdo-portfolio/og.png">
 <meta name="twitter:card" content="summary_large_image">
